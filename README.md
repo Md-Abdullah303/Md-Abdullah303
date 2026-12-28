@@ -1,4 +1,4 @@
-<!-- 🔥 Header & Banner Section -->
+ <!-- 🔥 Header & Banner Section -->
 <p align="center">
   <img src="Gemini_Generated_Image_uwj4ftuwj4ftuwj4.jpg" width="100%" style="border-radius: 15px;" alt="MD Abdullah Profile Banner">
 </p>    
@@ -104,6 +104,19 @@ Here are some of the standout full-stack applications I've engineered:
 </div>
 
 ---
+
+### 🐍 Contribution Graph (Halloween / Dark Theme)
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Md-Abdullah303/Md-Abdullah303/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Md-Abdullah303/Md-Abdullah303/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Md-Abdullah303/Md-Abdullah303/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+---
+
 
 ### ✍️ Random Dev Quote & Profile Views
 
